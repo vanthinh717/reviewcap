@@ -5,7 +5,7 @@ import dynamic from 'next/dynamic';
  * Sử dụng dynamic import với ssr: false để khắc phục lỗi 
  * "ffmpeg.wasm does not support nodejs" khi chạy trên Next.js.
  */
-const VideoEditor = dynamic(() => import('./editor'), { 
+const VideoEditor = dynamic(() => import('./editor'), {
   ssr: false,
   loading: () => (
     <div className="h-screen bg-[#050505] flex flex-col items-center justify-center gap-4">
@@ -13,7 +13,7 @@ const VideoEditor = dynamic(() => import('./editor'), {
       <h2 className="text-blue-500 font-black tracking-widest text-sm uppercase">
         Đang khởi tạo hệ thống Render...
       </h2>
-      <p className="text-slate-500 text-[10px]">Vui lòng chờ trong giây lát</p>
+      <p className="text-slate-500 text-[10px]">Vui lòng chờ trong giây lát (Web V1)</p>
     </div>
   )
 });
